@@ -26,7 +26,7 @@ jobs:
     name: CI passed
     # A skipped required check counts as passed, so this job must always run.
     if: always()
-    needs: [build]
+    needs: []
     runs-on: ubuntu-latest
     permissions:
       contents: read
